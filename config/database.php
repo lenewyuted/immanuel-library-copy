@@ -1,6 +1,6 @@
 <?php
 $host = "localhost"; //daftarkan ip server laptop kita
-$dbname = "immanuel_library";
+$dbname = "immanuel-library-copy";
 $username = "root";
 $password = "";
 //Charset itu aturan encode karakter. Agar ketika kita simpan, maka dia akan tetap simpan sesuai dengan nilainya. Kalau kita ga pakai utf8mb4, maka dia akan simpan dalam karakter random yang ga terbaca oleh database.
@@ -21,6 +21,5 @@ $options = [
 try {
     $pdo = new PDO($dsn, $username, $password, $options); //ini namanya constructor. variabel ini akan kita pakai untuk jika kita ingin berinteraksi dengan database kita
 } catch (PDOException $error) { //Setiap error akan masuk ke parameter error ini
-    die("Koneksi ke database gagal: " . $error -> getMessage()); //Jika terjadi error, maka aplikasinya akan langsung dihentikan menggunakan die dan memunculkan pesan dan alasan kenapa gagal koneksi
+    die("Koneksi ke database gagal: " . $error->getMessage()); //Jika terjadi error, maka aplikasinya akan langsung dihentikan menggunakan die dan memunculkan pesan dan alasan kenapa gagal koneksi
 }
-?>
