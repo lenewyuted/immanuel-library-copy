@@ -18,33 +18,6 @@ $title = "Beranda - Immanuel Library";
 <body>
   <?php require_once __DIR__ . "/components/landing/header.php" ?>
 
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="hero-text">
-      <span class="hero-badge">SISTEM MANAJEMEN PERPUSTAKAAN</span>
-      <h1>Kelola Koleksi Buku Sekolah <span>Lebih Rapi &amp; Modern</span></h1>
-      <p>Perpustakaan Digital membantu murid dan staf mencatat, meminjam, dan mengelola koleksi buku secara terpusat,
-        cepat, dan mudah diakses kapan saja.</p>
-      <div class="hero-cta">
-        <a href="pages/auth/login.php" class="btn btn-primary">Masuk ke Akun</a>
-        <a href="pages/books/index.php" class="btn btn-outline">Lihat Katalog Buku</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="card-stack">
-        <div class="catalog-card catalog-card--back"></div>
-        <div class="catalog-card catalog-card--mid"></div>
-        <div class="catalog-card catalog-card--front">
-          <div class="catalog-card-callno">813.6<br>HIR</div>
-          <div>
-            <p class="catalog-card-eyebrow">Fiksi &middot; 2005</p>
-            <h3 class="catalog-card-title">Laskar Pelangi</h3>
-            <p class="catalog-card-author">Andrea Hirata</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ STATISTIK & FITUR ============ -->
   <section class="section">
