@@ -15,14 +15,13 @@ $title = "Beranda - Immanuel Library";
   <link rel="stylesheet" href="styles/index.css">
 </head>
 
-
 <body>
   <?php require_once __DIR__ . "/components/landing/header.php" ?>
 
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="hero-text">
-      <span class="hero-badge">SISTEM MANAJEMEN PERPUSTAKAAN budi</span>
+      <span class="hero-badge">SISTEM MANAJEMEN PERPUSTAKAAN</span>
       <h1>Kelola Koleksi Buku Sekolah <span>Lebih Rapi &amp; Modern</span></h1>
       <p>Perpustakaan Digital membantu murid dan staf mencatat, meminjam, dan mengelola koleksi buku secara terpusat,
         cepat, dan mudah diakses kapan saja.</p>
