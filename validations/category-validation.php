@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . "/../repositories/category-repository.php";
-function getCategoryRequest($request) //menerima sebuah parameter
+function getCategoryRequest($request) //menerima sebuah parameterrr
 {
     return [
         'name' => trim(htmlspecialchars($request['name'])), // membuat inputan pengguna diubah menjadi spesial character dari html 
