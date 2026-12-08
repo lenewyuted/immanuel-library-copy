@@ -1,8 +1,8 @@
 <?php
 require_once __DIR__ . "/../../middleware/auth.php";
-requireRole(['admin']);
-require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../validations/category-validation.php";
+require_once __DIR__ . "/../../config/database.php";
+requireRole(['admin']);
 
 if (isset($_POST['store']) && $_SERVER['REQUEST_METHOD'] === "POST") {
     try {
