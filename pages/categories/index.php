@@ -48,6 +48,7 @@ $pageSubtitle = "Kelola kategori untuk mengelompokkan buku";
                 <th>Nama Kategori</th>
                 <th>Deskripsi</th>
                 <th>Jenis</th>
+                <th>Dibuat Pada</th>
                 <th>Jumlah Buku</th>
                 <th>Aksi</th>
               </tr>

@@ -3,15 +3,12 @@ require_once __DIR__ . "/../../middleware/auth.php";
 require_once __DIR__ . "/../../validations/category-validation.php";
 require_once __DIR__ . "/../../config/database.php";
 requireRole(['admin']);
-sessionStart();
 
 if (isset($_POST['store']) && $_SERVER['REQUEST_METHOD'] === "POST") {
     try {
         $pdo->beginTransaction();
-
         $request = getCategoryRequest($_POST);
         $errors = validateCategory($request);
-
         if (count($errors) > 0) {
             $_SESSION['errors'] = $errors;
             $_SESSION['old'] = $request;
@@ -19,10 +16,8 @@ if (isset($_POST['store']) && $_SERVER['REQUEST_METHOD'] === "POST") {
             header('location: ../../pages/categories/create.php');
             exit;
         }
-
         $query = "insert into categories (name, description, jenis) 
-                values (:name, :description, :jenis)";
-
+                 values (:name, :description, :jenis)";
         $stmt = $pdo->prepare($query);
         $stmt->execute([
             'name' => $request['name'],
@@ -34,7 +29,8 @@ if (isset($_POST['store']) && $_SERVER['REQUEST_METHOD'] === "POST") {
 
         header('location: ../../pages/categories/index.php');
         exit;
-    } catch (PDOException $th) {
-        throw $th;
+    } catch (PDOException $e) {
+        $pdo->rollBack();
+        throw $e;
     }
 }
