@@ -8,18 +8,20 @@ $pageSubtitle = "Buat kategori baru untuk mengelompokkan buku";
 
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tambah Kategori - Perpustakaan Digital</title>
   <link rel="stylesheet" href="../../styles/categories/create.css">
 </head>
+
 <body>
   <div class="app-shell">
-  <?php require_once __DIR__ . "/../../components/admin/sidebar.php" ?>
+    <?php require_once __DIR__ . "/../../components/admin/sidebar.php" ?>
 
     <main class="app-main">
-    <?php require_once __DIR__ . "/../../components/admin/topbar.php" ?>
+      <?php require_once __DIR__ . "/../../components/admin/topbar.php" ?>
 
       <div class="app-content">
         <form method="POST" action="../../actions/categories/store.php">
@@ -33,6 +35,10 @@ $pageSubtitle = "Buat kategori baru untuk mengelompokkan buku";
               <label for="description">Deskripsi</label>
               <textarea id="description" name="description" rows="3" placeholder="Deskripsi singkat kategori"></textarea>
             </div>
+            <div class="form-group">
+              <label for="jenis">Jenis</label>
+              <textarea id="jenis" name="jenis" rows="3" placeholder="Jenis kategori"></textarea>
+            </div>
 
             <div class="form-actions">
               <a href="index.php" class="btn btn-outline">Batal</a>
@@ -44,4 +50,5 @@ $pageSubtitle = "Buat kategori baru untuk mengelompokkan buku";
     </main>
   </div>
 </body>
+
 </html>

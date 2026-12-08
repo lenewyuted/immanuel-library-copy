@@ -11,18 +11,20 @@ $pageSubtitle = "Perbarui data kategori";
 
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Edit Kategori - Perpustakaan Digital</title>
   <link rel="stylesheet" href="../../styles/categories/edit.css">
 </head>
+
 <body>
   <div class="app-shell">
-  <?php require_once __DIR__ . "/../../components/admin/sidebar.php" ?>
+    <?php require_once __DIR__ . "/../../components/admin/sidebar.php" ?>
 
     <main class="app-main">
-    <?php require_once __DIR__ . "/../../components/admin/topbar.php" ?>
+      <?php require_once __DIR__ . "/../../components/admin/topbar.php" ?>
 
       <div class="app-content">
         <form method="POST" action="../../actions/categories/update.php">
@@ -37,6 +39,14 @@ $pageSubtitle = "Perbarui data kategori";
               <label for="description">Deskripsi</label>
               <textarea id="description" name="description" rows="3"><?= $category['description'] ?></textarea>
             </div>
+            <div class="form-group">
+              <label for="description">Jenis</label>
+              <textarea id="description" name="description" rows="3"><?= $category['jenis'] ?></textarea>
+            </div>
+            <div class="form-group">
+              <label for="description">Dibuat Pada</label>
+              <textarea id="description" name="description" rows="3"><?= $category['created_at'] ?></textarea>
+            </div>
 
             <div class="form-actions">
               <a href="index.php" class="btn btn-outline">Batal</a>
@@ -48,4 +58,5 @@ $pageSubtitle = "Perbarui data kategori";
     </main>
   </div>
 </body>
+
 </html>

@@ -48,6 +48,7 @@ $pageSubtitle = "Kelola kategori untuk mengelompokkan buku";
                 <th>Nama Kategori</th>
                 <th>Deskripsi</th>
                 <th>Jenis</th>
+                <th>Dibuat Pada</th>
                 <th>Jumlah Buku</th>
                 <th>Aksi</th>
               </tr>
@@ -65,6 +66,7 @@ $pageSubtitle = "Kelola kategori untuk mengelompokkan buku";
                   </td>
                   <td><?= $category['description'] ?></td>
                   <td><?= $category['jenis'] ?></td>
+                  <td><?= $category['created_at'] ?></td>
                   <td><span class="badge badge-muted"><?= $category['total_books'] ?> buku</span></td>
                   <td>
                     <div class="cell-actions">
